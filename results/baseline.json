@@ -1,0 +1,15 @@
+{
+  "dataset": "digits",
+  "dims": [
+    16,
+    24,
+    10
+  ],
+  "topology": "clements",
+  "n_mzis": 717,
+  "optical_depth": 74,
+  "digital_accuracy": 0.9355555555555556,
+  "transferred_accuracy": 0.9355555555555556,
+  "native_accuracy": 0.96,
+  "decomposition_mismatch": 3.668440553803313e-15
+}

@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+set -e
+python3 tests/test_core.py
+python3 experiments/run_baseline.py
+python3 experiments/run_theory.py
+python3 experiments/run_validation.py
+python3 experiments/run_sweeps.py
+python3 experiments/run_budget.py
+python3 experiments/make_figures.py
