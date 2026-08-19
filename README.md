@@ -63,8 +63,8 @@ grows), imperfect couplers are unable to get there, so settings are functionnaly
 
 ![unreachable](figures/fig12_unreachable.png)
 
-Thus it is essential for the calibration to re-optimize phases. This process kills ~90%. Unfortunatly,however the rest is irreducible
-and grows with N. That's what Hamerly 2022 fixes architecturally.
+Thus it is essential for the calibration to re-optimize phases. This process kills ~90%. Unfortunatly, however the rest is irreducible
+and grows with N. Which is what Hamerly 2022 fixes architecturally.
 
 ![achievable](figures/fig13_achievable_dac.png)
 
