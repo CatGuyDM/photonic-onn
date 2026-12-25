@@ -1,4 +1,4 @@
-# Photonic neural network simulator :)
+# Photonic neural network simulator
 
 Optical neural nets from meshes of Mach-Zehnder interferometers. How much hardware
 imperfection can one absorb before it breaks!? :O The project is completly Pure NumPy, and the backward pass through the mesh was derived by hand (Wirtinger calculus), checked
