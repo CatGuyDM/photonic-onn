@@ -1,5 +1,5 @@
 # Photonic neural network simulator
-1
+
 Optical neural nets from meshes of Mach-Zehnder interferometers. How much hardware
 imperfection can one absorb before it breaks!? :O The project is completly Pure NumPy, and the backward pass through the mesh was derived by hand (Wirtinger calculus), checked
 against finite differences to 1e-10. Decompositions exact to 1e-15.
